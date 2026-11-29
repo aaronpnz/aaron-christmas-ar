@@ -4,20 +4,19 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Aaron Christmas AR</title>
-  loads A‑Frame from aframe.io releases version 1.4.2 aframe.min.js
-  loads mindar-image-aframe.prod.js from jsdelivr
+<script src="https://aframe.io/releases/1.4.2/aframe.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/mind-ar@1.2.5/dist/mindar-image-aframe.prod.js"></script>
 <style>
-body{margin:0;overflow:hidden}
+body{margin:0;overflow:hidden;}
 #overlay{position:fixed;top:10px;left:10px;z-index:9999;color:#fff;background:rgba(0,0,0,.7);padding:10px;border-radius:8px;font-family:Arial,sans-serif}
 </style>
 </head>
 <body>
-<div id="overlay">🎄 Point camera at the tree and snow globe</div>
-<a-scene mindar-image="imageTargetSrc: ./targets.mind;" embedded color-space="sRGB" vr-mode-ui="enabled: false">
+<div id="overlay">Point camera at the tree and snow globe</div>
+<a-scene mindar-image="imageTargetSrc: ./targets.mind;" embedded color-space="sRGB" vr-mode-ui="enabled:false">
 <a-camera position="0 0 0" look-controls="enabled:false"></a-camera>
 <a-entity mindar-image-target="targetIndex: 0">
-<a-sphere color="red" radius="0.5" position="0 0 0">
-</a-sphere>  
+<a-sphere color="red" radius="0.5" position="0 0 0"></a-sphere>
 </a-entity>
 </a-scene>
 </body>
